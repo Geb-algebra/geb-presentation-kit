@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "html-slides": {
+      "commit": "4484102f59c5294a560ef09b082fe1e17f47d914",
+      "computedHash": "d1bcd8d85137880676ba5e0308fd737f6526554f5408a7561d05b0739d00968b",
+      "skillPath": "skills/html-slides/SKILL.md",
+      "source": "Geb-algebra/html-slides",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
