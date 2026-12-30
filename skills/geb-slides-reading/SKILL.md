@@ -17,4 +17,4 @@ description: 配布・事前共有など、説明者なしで読む資料に適�
 
 [Reactテンプレート](assets/design.ts)は、このデザインの書体、色、余白と固定領域を実装している。
 
-各マスターのMDXの書き方は[記述ガイド](references/authoring-guide.md)を参照する。
+資料の作成・検証・配布は `html-slides` に従う。各マスターのMDXの書き方は[記述ガイド](references/authoring-guide.md)を参照する。

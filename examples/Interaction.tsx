@@ -1,7 +1,7 @@
 import {useState} from 'react'
 import {createPortal} from 'react-dom'
 import './interactive-example.css'
-import {useSlidePortal} from '@/runtime/portal'
+import {useSlidePortal} from 'html-slides/runtime/portal'
 
 export function Interaction() {
   const [text,setText] = useState('')

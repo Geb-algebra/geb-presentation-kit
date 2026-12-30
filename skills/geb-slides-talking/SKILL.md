@@ -14,4 +14,4 @@ description: 登壇・口頭発表など、話し手の説明を視覚的に補�
 
 [Reactテンプレート](assets/design.ts)は、このデザインの書体、色、余白と固定領域を実装している。
 
-各マスターのMDXの書き方は[記述ガイド](references/authoring-guide.md)を参照する。
+資料の作成・検証・配布は `html-slides` に従う。各マスターのMDXの書き方は[記述ガイド](references/authoring-guide.md)を参照する。
