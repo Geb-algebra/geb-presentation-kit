@@ -3,17 +3,21 @@
   --foreground: oklch(.24 .017 236.36);
   --primary: oklch(.25 .0541 236.36);
   --primary-foreground: white;
-  --secondary: #e2e9ed;
+  --fill-color-1: oklch(.957 .006 236.36);
+  --fill-color-2: oklch(.997 .006 236.36);
+  --border: oklch(.907 .006 236.36);
+
+  /* for shadcn/ui */
+  --secondary: var(--fill-color-1);
   --secondary-foreground: var(--primary);
   --muted: #e2e9ed;
   --muted-foreground: #536571;
   --accent: oklch(.49 .093 236.36);
   --accent-foreground: white;
-  --card: #fff;
+  --card: var(--fill-color-2);
   --card-foreground: var(--foreground);
   --popover: #fff;
   --popover-foreground: var(--foreground);
-  --border: #cbd5dc;
   --input: var(--border);
   --ring: var(--accent);
   --destructive: #a72734;

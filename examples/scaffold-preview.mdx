@@ -1,0 +1,40 @@
+export const design = 'geb-slides-reading'
+
+:::title
+# デザインテーマのプレビュー
+
+サンプル資料
+
+2026-12-31
+:::
+
+:::content
+# 本文スライド
+
+見出しとリード文の文字組みを確認します。
+
+- 本文と**強調テキスト**
+- リストの余白と行間
+
+| 項目 | 確認すること |
+| --- | --- |
+| 配色 | 背景と文字のコントラスト |
+| 文字組み | サイズと行間 |
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 24, marginTop: 32}}>
+  {['primary', 'secondary', 'card'].map(token => (
+    <div key={token} style={{
+      display: 'grid',
+      placeItems: 'center',
+      minHeight: 112,
+      border: '1px solid var(--border)',
+      borderRadius: 'var(--radius)',
+      backgroundColor: 'var(--' + token + ')',
+      color: 'var(--' + token + '-foreground)',
+      fontWeight: 700,
+    }}>
+      {token}
+    </div>
+  ))}
+</div>
+:::

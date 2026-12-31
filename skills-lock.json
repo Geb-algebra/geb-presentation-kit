@@ -1,8 +1,22 @@
 {
   "skills": {
+    "composable-skill-design": {
+      "commit": "07a53aff60669f41114bf3f213fd645686f1dc18",
+      "computedHash": "b7df2ddc43dab069313869e313cbb2e33e04f6cd1da32976c28a90f43939d570",
+      "skillPath": "composable-skill-design/SKILL.md",
+      "source": "Geb-algebra/geb-agent-skills",
+      "sourceType": "github"
+    },
+    "geb-design-preferences": {
+      "commit": "07a53aff60669f41114bf3f213fd645686f1dc18",
+      "computedHash": "f84c2f460cbab894f6cbcadb7dcdc11f4e91adc232954f4b580f45752b4296e0",
+      "skillPath": "geb-design-preferences/SKILL.md",
+      "source": "Geb-algebra/geb-agent-skills",
+      "sourceType": "github"
+    },
     "html-slides": {
-      "commit": "4484102f59c5294a560ef09b082fe1e17f47d914",
-      "computedHash": "d1bcd8d85137880676ba5e0308fd737f6526554f5408a7561d05b0739d00968b",
+      "commit": "a5809205d954466a2ac1cbae783792109e324d88",
+      "computedHash": "fb310b05d83c2021d7395919a7f0c58cf1d1f63853ff3f25f83bc05bc904a396",
       "skillPath": "skills/html-slides/SKILL.md",
       "source": "Geb-algebra/html-slides",
       "sourceType": "github"
